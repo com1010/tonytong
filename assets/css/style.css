@@ -117,6 +117,11 @@ details.toc .toc-list li.chap { font-weight: 600; color: var(--ink); margin-top:
 .book-item.stacked .cover + .cover { margin-top: 18px; }
 .book-item.wide { grid-template-columns: 384px 1fr; align-items: start; }
 .book-item.wide .cover { max-width: 384px; }
+/* book cover + Tony Tong uniform photo side by side */
+.cover-pair { display: flex; gap: 14px; align-items: flex-end; flex-wrap: wrap; }
+.cover-pair .cover { flex: 1 1 0; min-width: 0; max-width: 240px; }
+.cover-pair .cover.uniform { max-width: 150px; }
+@media (max-width: 700px) { .cover-pair .cover { max-width: 46%; } .cover-pair .cover.uniform { max-width: 32%; } }
 .book-item.tall { grid-template-columns: 325px 1fr; align-items: start; }
 .book-item.tall .cover { max-width: 325px; }
 @media (max-width: 700px) { .book-item { grid-template-columns: 1fr; } .book-item .cover { max-width: 200px; margin: 0 auto; } .book-item.stacked .cover { max-width: 100%; } .book-item.wide { grid-template-columns: 1fr; } .book-item.wide .cover { max-width: 320px; } .book-item.tall { grid-template-columns: 1fr; } .book-item.tall .cover { max-width: 280px; } }
