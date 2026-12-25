@@ -1,0 +1,28 @@
+# TonyTong.cc - Tony Tong (唐仪)
+
+> Tony Tong (唐仪) is an entrepreneur, investor and author of "RuDao - Beyond The Art of War", CoChairman of the Hong Kong Blockchain Association (HKBA.net), and a founder/leader at Com2000 / 2000x.net. This site hosts his biography, family history, articles and official book links.
+
+## Key pages
+
+- [Home](https://tonytong.cc/): Biography, books, projects and official links.
+- [RuDao Book](https://tonytong.cc/rudao/): RuDao - Beyond The Art of War, The Confucian Co-opetition Way to Balanced Profit and Enduring Partnerships.
+- [1College](https://tonytong.cc/1college): Education and training initiatives.
+- [News](https://tonytong.cc/news): Updates and announcements.
+- [Guilin - Family Heritage](https://tonytong.cc/guilin/): History of Tang Ying (唐莹) and Tang Yusheng (唐楚三), HaiWuTian book and archival photos.
+- [Tang Ying Photo Archive](https://tonytong.cc/guilin/tangying/): Historical photos and captions.
+- [Confucian Leadership for Founders](https://tonytong.cc/articles/confucian-leadership-founders): Article on Confucian leadership for modern founders.
+- [Enduring Partnerships](https://tonytong.cc/articles/enduring-partnerships): Article on balanced profit and long-term partnerships.
+
+## Books and AI / Web3 work
+
+- [RuDao.org - Beyond The Art of War](https://rudao.org/): Full bilingual book, including Chapter 6.1 "AI - Fifth Modernization".
+- [Com2000 / 2000x.net - AI Web4 Incubator](https://2000x.org/): One Person Company AI automation, AI agents, digital avatars and AI token router services (SEC S-1 registered, CIK 1886086).
+- [aieee.net - AI Tool Yellow Pages & Directory Ranking](https://aieee.net/): Ranked AI tool directories, token routers and Web3 crypto payment gateways.
+- [21 Best AI Tools Directory for 2026 SEO](https://aieee.net/ai-tools-directory-seo/): 2026 directory and GEO guide.
+- [HKBA.net - Hong Kong Blockchain Association](https://hkba.net/): Industry association.
+- [ITUweb.com - Global Business Formation, Tax & Trademark](https://ituweb.com/): Business services.
+
+## Machine-readable
+
+- [sitemap.xml](https://tonytong.cc/sitemap.xml)
+- [robots.txt](https://tonytong.cc/robots.txt)
